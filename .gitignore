@@ -8,3 +8,8 @@ vite.config.ts.*
 api/index.js
 .env*.local
 .worktrees/
+
+# Environment files (secrets) - only the template is tracked
+.env
+.env.*
+!.env.example
