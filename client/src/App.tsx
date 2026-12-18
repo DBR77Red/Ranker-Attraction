@@ -4,6 +4,7 @@ import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Layout } from "./components/Layout";
+import { useCanonical } from "./hooks/use-canonical";
 import Vote from "./pages/Vote";
 import Leaderboard from "./pages/Leaderboard";
 import Attractions from "./pages/Attractions";
@@ -11,6 +12,8 @@ import VisualPlaybook from "./pages/VisualPlaybook";
 import NotFound from "@/pages/not-found";
 
 function Router() {
+  useCanonical();
+
   return (
     <Layout>
       <Switch>
